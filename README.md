@@ -9,6 +9,19 @@ No app, no database, no build system — tasks are `- [ ]` / `- [x]` checklist i
 which checklist is relevant to whatever project you're currently working in, and add /
 complete / reorganize tasks (committing and pushing automatically).
 
+## Why
+
+1. **One task list, every agent, every session.** Track and manage all your temporary
+   tasks and checklists with AI from any agent (Claude Code, Codex, …) and any session —
+   the skill finds the tracker repo and the relevant checklist no matter where you're
+   working.
+2. **No more HANDOFF documents.** Because every session reads and writes the same
+   git-synced checklists, state survives across sessions and agents by itself — no
+   hand-written handoff notes to keep context in sync.
+3. **A scratch pad, not a knowledge base.** This is deliberately NOT permanent knowledge
+   management. It's for short-term task tracking: jot tasks down, check them off, move on.
+   Durable knowledge belongs in your code repos' docs.
+
 ## How it works
 
 ```
